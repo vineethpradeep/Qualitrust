@@ -161,3 +161,45 @@
     }
 
 }
+
+@media (max-width: 992px) {
+    .testimonial-happy-face {
+        top: -25%;
+        right: -10%;
+        width: 120px;
+    }
+
+    .testimonial-loop-arrow {
+        top: 25%;
+        left: 5%;
+        width: 120px;
+    }
+}
+
+@media (max-width: 576px) {
+    .testimonial-happy-face {
+        top: -15%;
+        right: -5%;
+        width: 120px;
+    }
+
+    .testimonial-loop-arrow {
+        top: 20%;
+        left: 3%;
+        width: 90px;
+    }
+}
+
+@media (max-width: 400px) {
+    .testimonial-happy-face {
+        top: -10%;
+        right: -3%;
+        width: 120px;
+    }
+
+    .testimonial-loop-arrow {
+        top: 31%;
+        left: 2%;
+        width: 100px;
+    }
+}
